@@ -1,0 +1,6 @@
+@IOTAutenticacao_HostAddress = http://localhost:5082
+
+GET {{IOTAutenticacao_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
